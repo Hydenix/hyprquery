@@ -30,5 +30,13 @@
     "repo": "nixpkgs",
     "rev": "3ed67ec0a4d3c7ab4ae1f04f8ee8df07bfa506a2",
     "type": "github"
+  },
+  "src": {
+    "lastModified": 1781363547,
+    "narHash": "sha256-nGvpj4vbhUX2Xh6usUPQghKdj2Wy6ADMU16SSrKwzkA=",
+    "owner": "HyDE-Project",
+    "repo": "hyprquery",
+    "rev": "002af783eeb8c487a4bf90d75e5a804340557967",
+    "type": "github"
   }
 }

@@ -1,7 +1,6 @@
-{ self, lib, ... }:
+{ inputs, ... }:
 let
-  version = lib.fileContents ../VERSION;
-  build = pkgs: pkgs.callPackage ./_package.nix { inherit version; };
+  build = pkgs: pkgs.callPackage ./_package.nix { inherit (inputs) src; };
 in
 {
   perSystem =

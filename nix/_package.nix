@@ -9,22 +9,13 @@
   hyprlang,
   libxkbcommon,
   autoPatchelfHook,
-  version,
+  src,
 }:
 stdenv.mkDerivation {
   pname = "hyprquery";
-  inherit version;
+  version = lib.fileContents "${src}/VERSION";
 
-  # Only what the build reads, so editing docs or Nix files does not rebuild it.
-  src = lib.fileset.toSource {
-    root = ../.;
-    fileset = lib.fileset.unions [
-      ../CMakeLists.txt
-      ../LICENSE
-      ../man
-      ../src
-    ];
-  };
+  inherit src;
 
   nativeBuildInputs = [
     cmake
